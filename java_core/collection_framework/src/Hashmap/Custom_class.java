@@ -12,6 +12,7 @@ public class Custom_class {
 		city c1= new city("pune");
 		city c2= new city("pune");
 		
+		
 		HashMap<city,Integer>map= new HashMap<city,Integer>();
 		map.put(c1, 411038);
 		map.put(c2, 411052);
